@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="saude.css">
+    <script src="saude.js"></script>
+    <title>Saúde</title>
+</head>
+<body>
+    <h1>Calcule seu IMC</h1>
+    <div class="quadrado">
+        <p id="textop"><b>Use essa tabela para calcular o seu IMC.</b></p>
+        <div class="form">
+    <form>
+        <label for="peso">Seu peso (em kg):</label>
+        <input type="number" name="peso" id="peso"> <br> <br>
+
+        <label for="altura">Sua altura (em metros):</label>
+        <input type="number" name="altura" id="altura"> <br> <br>
+
+        <button type="button" onclick="calcularIMC()">Calcular IMC
+        </button>
+    </form>
+        </div>
+
+        <b>
+        <div id="IMCfinal"></div>
+        <div id="mensagem"></div> <br>
+        <img id="imagemIMC" src="">
+        <b>
+    </div>
+</body>
+</html>

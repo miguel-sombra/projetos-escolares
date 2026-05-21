@@ -1,0 +1,44 @@
+body {
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-family: 'Courier New', Courier, monospace ;
+    font-size: 60px;
+}
+
+#textop { 
+    text-align: center;
+    font-size: 30px;
+}
+.quadrado {
+    margin: 5px;
+    padding: 25px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color:darkgray;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.form {
+    margin: 30px;
+}
+
+#IMCfinal {
+    text-align: center;
+}
+
+#mensagem {
+    text-align: center;
+}
+
+#imagemIMC {
+    display: block;
+    margin: auto;
+    border: 1px solid black;
+    border-radius: 10px;
+}
